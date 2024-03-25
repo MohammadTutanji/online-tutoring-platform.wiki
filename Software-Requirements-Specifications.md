@@ -10,12 +10,6 @@ Welcome to our online tutoring platform. Whether you're striving for better grad
 1. The user shall be able to give feedback to the System.
 1. The user shall be able to choose his or her favorite tutor. 
 
-# Quality Attributes
-1. The website shall have high-quality video
-2. The video shall have 2x speed
-3.
-4.
-5.
 
 
 
