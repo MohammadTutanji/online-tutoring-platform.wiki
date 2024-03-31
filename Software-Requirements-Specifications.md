@@ -9,14 +9,31 @@ Welcome to our online tutoring platform. Whether you're striving for better grad
 1. The user shall be able to enhance his or her learning experience.
 1. The user shall be able to give feedback to the System.
 1. The user shall be able to choose his or her favorite tutor. 
-
-
 # Quality Attributes
-1. Usability: This quality describes how simple and intuitive it is for administrators, instructors, and students to utilize the platform. A highly useable platform will make it easy for users to complete their jobs with its simple navigation, easy-to-use interfaces, and low cognitive load.
-2. Reliability: Reliability makes ensuring that there is no unforeseen downtime or faults and that the platform functions consistently and predictably. It involves elements like data integrity, fault tolerance, and system availability. Users get confidence from a dependable platform that guarantees continuous access to educational materials and support services.
-3. Performance: Performance is the measure of the platform's ability to manage workload demands and react to user interactions with efficiency. It includes things like throughput, scalability, response time, and resource usage. A high-performance platform can handle an increasing number of users without sacrificing service quality, respond quickly, and facilitate seamless user interaction.
-4. Security: Considering the delicate nature of educational data and the possible hazards of unauthorized access or data breaches, security is crucial for any online tutoring platform. This characteristic encompasses actions like data encryption, access control, user authentication, and adherence to privacy laws. A secure platform guarantees data availability, confidentiality, and integrity while protecting user information.
-5. Scalability: The capacity of a platform to handle growing user demand and workload without compromising dependability or performance is known as scalability. It encompasses both horizontal scalability (dividing up the workload among several systems) and vertical scalability (expanding resources within a single system). A scalable platform can handle expansion and adjust to shifting usage trends without impairing the educational process.
+1.  Usability: This quality describes how simple and intuitive it is for administrators, instructors, and students to utilize the platform. A highly useable platform will make it easy for users to complete their jobs with its simple navigation, easy-to-use interfaces, and low cognitive load.
+1. Reliability: Reliability makes ensuring that there is no unforeseen downtime or faults and that the platform functions consistently and predictably. It involves elements like data integrity, fault tolerance, and system availability. Users get confidence from a dependable platform that guarantees continuous access to educational materials and support services.
+1. Performance: Performance is the measure of the platform's ability to manage workload demands and react to user interactions with efficiency. It includes things like throughput, scalability, response time, and resource usage. A high-performance platform can handle an increasing number of users without sacrificing service quality, respond quickly, and facilitate seamless user interaction.
+1. Security: Considering the delicate nature of educational data and the possible hazards of unauthorized access or data breaches, security is crucial for any online tutoring platform. This characteristic encompasses actions like data encryption, access control, user authentication, and adherence to privacy laws. A secure platform guarantees data availability, confidentiality, and integrity while protecting user information.
+1. Scalability: The capacity of a platform to handle growing user demand and workload without compromising dependability or performance is known as scalability. It encompasses both horizontal scalability (dividing up the workload among several systems) and vertical scalability (expanding resources within a single system). A scalable platform can handle expansion and adjust to shifting usage trends without impairing the educational process.
 # Constraints
+1. Limited Access: Some students may lack reliable internet or devices that support the platform's software, restricting its reach, especially in places with minimal infrastructure or resources.
+1. Time Zone Logistics: Flexibility enables scheduling across time zones, yet coordinating tutoring between distant regions requires planning to accommodate everyone.
+1. Inconsistent Quality: Guaranteeing effective instruction across subjects challenges recruiting and training qualified tutors to engage students individually.
+1. Affordability Barriers: Though intended for all, costs may exclude some students unless flexible pricing or financial assistance improve accessibility.
+# Actors/Roles
+1. Student: The primary user of the platform who seeks tutoring services to improve their learning outcomes. 
+1. Tutor: The individuals responsible for providing tutoring services on the platform.
+1. Payment Gateway: If your platform involves financial transactions for tutoring services, the payment gateway actor represents the external service responsible for processing payments securely.
+# Assumptions
+1. Internet Access - Users of the platform are assumed to have reliable internet access since the platform operates fully online.  
+1. Device Compatibility - Users are expected to access the platform through standard devices like computers, laptops, tablets or smartphones that can run the required software.
+1. Basic Computer Skills - Users need fundamental computer skills like signing up, scheduling and using communication tools to navigate the platform.
+1. Privacy and Security Awareness - Users understand the need to protect login credentials and personal data when using the online platform.
+1. Payment Capability - Users opting for paid services can pay through the available methods. 
+1. Effective Communication - Users can communicate well with tutors and admins via messaging and video.
+1. Scalability - The platform can scale up in users and usage without performance loss.
+1. Feedback and Improvement - Users will provide feedback to iteratively improve their platform experience.
+# Use case
 
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/8fbdb5b2-4fb8-43e0-bfd1-158b557b7f11)
 
