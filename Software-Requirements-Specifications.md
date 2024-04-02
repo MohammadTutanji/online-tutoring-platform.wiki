@@ -36,4 +36,6 @@ Welcome to our online tutoring platform. Whether you're striving for better grad
 # Use case
 
 ![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/0d920736-e888-4069-bfc6-4def65134508)
+# Use case description
+|| Use case name || Online tutor platform ||
 
