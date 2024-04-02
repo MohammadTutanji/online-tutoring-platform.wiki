@@ -37,5 +37,23 @@ Welcome to our online tutoring platform. Whether you're striving for better grad
 
 ![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/0d920736-e888-4069-bfc6-4def65134508)
 # Use case description
-|| Use case name || Online tutor platform ||
+| Use case name | Online tutor platform |
+---|---
+|Primary Actors| Student|
+|Secondary Actors| Tutor, payment Gateway|
+|Precondition| Student must be registered and logged into the online tutoring platform.
+|            |Tutor availability must be known.|
+|Postcondition| Tutoring session is scheduled and confirmed.|
+|             | Payment for the session is processed successfully|
+|Happy Scenario| Student logs into the online tutoring platform.|
+|              | Student navigates to the scheduling interface.|
+|              | Student selects desired date and time for the tutoring session.|
+|              | Student chooses preferred tutor|
+|              | Platform checks tutor availability for the selected date and time.|
+|              | If tutor is available, session is reserved and confirmed.|
+|              | Student proceeds to payment step.|
+|              | Student provides payment details.|
+|              | Payment Gateway processes the payment transaction.|
+|              | Payment confirmation is received|
+|              | Student receives confirmation of scheduled tutoring session.|
 
