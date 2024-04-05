@@ -2,6 +2,10 @@
 ## What is the online Tutoring platform? 
 At our online tutoring platform, we believe that education should be accessible to everyone, regardless of location, age,  or schedule constraints. That's why we have created an online learning environment that brings quality tutoring right to your fingertips. Our platform offers flexibility and convenience, allowing students to schedule tutoring sessions at times that work best for them. Whether you prefer early morning sessions before school or late-night study sessions, we've got you covered. We, as students,  understand that every student has unique learning preferences, which is why we prioritize personalized instruction. With advanced technology and interactive tools at your disposal, learning on our platform is engaging and effective. From online whiteboards to real-time chat features, we provide all the resources you need to enhance your learning experience.
 Welcome to our online tutoring platform. Whether you're striving for better grades, pursuing your passion for learning, or preparing for future success, we are here to help you reach your goals. Unlock your full potential with our online tutoring platform today, tomorrow, and forever!
+# Actors/Roles
+1. Student: The primary user of the platform who seeks tutoring services to improve their learning outcomes. 
+1. Tutor: The individuals responsible for providing tutoring services on the platform.
+1. Payment Gateway: If your platform involves financial transactions for tutoring services, the payment gateway actor represents the external service responsible for processing payments securely.
 # Functional Requirements 
 1. The user shall be able to have authenticating account.
 1. The user shall be able to schedule tutoring sessions at times that work best for them.
@@ -20,10 +24,6 @@ Welcome to our online tutoring platform. Whether you're striving for better grad
 1. Time Zone Logistics: Flexibility enables scheduling across time zones, yet coordinating tutoring between distant regions requires planning to accommodate everyone.
 1. Inconsistent Quality: Guaranteeing effective instruction across subjects challenges recruiting and training qualified tutors to engage students individually.
 1. Affordability Barriers: Though intended for all, costs may exclude some students unless flexible pricing or financial assistance improve accessibility.
-# Actors/Roles
-1. Student: The primary user of the platform who seeks tutoring services to improve their learning outcomes. 
-1. Tutor: The individuals responsible for providing tutoring services on the platform.
-1. Payment Gateway: If your platform involves financial transactions for tutoring services, the payment gateway actor represents the external service responsible for processing payments securely.
 # Assumptions
 1. Internet Access - Users of the platform are assumed to have reliable internet access since the platform operates fully online.  
 1. Device Compatibility - Users are expected to access the platform through standard devices like computers, laptops, tablets or smartphones that can run the required software.
