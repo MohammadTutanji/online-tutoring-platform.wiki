@@ -35,7 +35,8 @@ Welcome to our online tutoring platform. Whether you're striving for better grad
 1. Feedback and Improvement - Users will provide feedback to iteratively improve their platform experience.
 # Use case
 
-![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/0d920736-e888-4069-bfc6-4def65134508)
+<img width="759" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/26866a01-ee87-4144-8b36-d0ec484f1dd1">
+
 # Use case description
 | Use case name | Online tutor platform |
 ---|---
