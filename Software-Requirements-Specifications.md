@@ -46,7 +46,7 @@ Welcome to our online tutoring platform. Whether you're striving for better grad
 |            |Tutor availability must be known.|
 |Postcondition| Tutoring session is scheduled and confirmed.|
 |             | Payment for the session is processed successfully|
-|Happy Scenario| Student logs into the online tutoring platform.|
+|Normal Flow  | Student logs into the online tutoring platform.|
 |              | Student navigates to the scheduling interface.|
 |              | Student selects desired date and time for the tutoring session.|
 |              | Student chooses preferred tutor|
