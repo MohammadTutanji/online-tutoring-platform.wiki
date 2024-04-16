@@ -1,3 +1,3 @@
 # SDD
 ## Introduction
-purpose
+purpose:
