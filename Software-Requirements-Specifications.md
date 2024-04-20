@@ -33,6 +33,9 @@ Welcome to our online tutoring platform. Whether you're striving for better grad
 1. Effective Communication - Users can communicate well with tutors and admins via messaging and video.
 1. Scalability - The platform can scale up in users and usage without performance loss.
 1. Feedback and Improvement - Users will provide feedback to iteratively improve their platform experience.
+# Context Diagram
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/0269a640-c308-4ff7-b2fa-c6f1a4a2b517)
+
 # Use case
 
 <img width="759" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/26866a01-ee87-4144-8b36-d0ec484f1dd1">
