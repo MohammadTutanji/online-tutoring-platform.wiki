@@ -20,4 +20,7 @@ Scope: The scope underlies into multiple considerations:
 1.  **Support and Maintenance:** The platform will offer customer support channels for users to seek assistance, report issues, and provide feedback. Regular maintenance and updates will be conducted to ensure the platform's reliability, performance, and security.
 1.  **Scalability:** The platform will be designed with scalability in mind to accommodate growth in user base and demand for tutoring services. Scalability considerations will include server infrastructure, database architecture, and performance optimization strategies.
 1.  **Compliance:** The platform will comply with relevant laws, regulations, and standards related to data protection, privacy, accessibility, and online education. Compliance measures will be implemented to protect users' rights and ensure legal and ethical standards are met.
-
+# System Architecture 
+## Overview 
+## Components
+## Interactions 
