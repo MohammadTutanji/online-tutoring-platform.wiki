@@ -38,6 +38,8 @@ Leverage Technology: Our platform harnesses advanced technology and interactive 
 ## Interactions 
 # Design patterns and Principles
 ## Design Patterns
+Decorator Pattern:
+The decorator pattern could be used to enhance sessions with additional features or resources. For example, a premium session decorator could add access to advanced tools or specialized resources for an additional fee.
 ## Principles
 # Data Design 
 ## Database Schema
