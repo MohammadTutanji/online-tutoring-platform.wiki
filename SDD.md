@@ -1,11 +1,3 @@
-# Introduction
-## Purpose
- Our purpose underlies into multiple occasions:
-1. Promote Accessibility: We believe that education should be accessible to everyone, regardless of their location, age, or schedule constraints. Our platform breaks down barriers to education by offering tutoring services that can be accessed from anywhere with an internet connection.
-1. Offer Flexibility: Recognizing that students have varying schedules and preferences, our platform allows users to schedule tutoring sessions at times that suit their individual needs. Whether it's early morning sessions before school or late-night study sessions, we aim to accommodate students' preferred learning times.
-1. Prioritize Personalization: We understand that every student has unique learning preferences and needs. Therefore, our platform emphasizes personalized instruction, tailoring tutoring sessions to address each student's specific goals, challenges, and learning styles.
-Leverage Technology: Our platform harnesses advanced technology and interactive tools to create an engaging and effective learning experience. Features such as online whiteboards and real-time chat facilitate collaboration between students and tutors, enhancing the effectiveness of the learning process.
-1. Empower Students: Our platform aims to empower students to unlock their full potential and achieve their academic and personal goals. Whether they're striving for better grades, pursuing their passion for learning, or preparing for future success, we are committed to supporting students on their educational journey.
 
 ## Scope
  The scope underlies into multiple considerations:
