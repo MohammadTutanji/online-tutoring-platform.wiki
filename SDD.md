@@ -44,6 +44,8 @@ The decorator pattern could be used to enhance sessions with additional features
 # Data Design 
 ## Database Schema
 ## Data Flow Diagrams 
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/a54b4e5d-629a-4b29-bf04-d4c59ad12604)
+
 # User Interface Design
 ## Wireframes
 ## Navigation
