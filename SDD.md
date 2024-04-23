@@ -20,15 +20,15 @@ Leverage Technology: Our platform harnesses advanced technology and interactive 
 1. Client Interface:
 * Web Application: Responsive web application accessible from desktop and mobile browsers.
 * Mobile Application: Cross-platform mobile app for iOS and Android devices, offering on-the-go access.
-1. Server-Side Components:
+2. Server-Side Components:
 * Web Server: Hosts the web application, serving static and dynamic content to clients.
 * Application Server: Implements business logic, manages user sessions, and orchestrates interactions between clients and other services.
 * Database Server: Stores user data, session information, content, and analytics data. Utilizes relational and non-relational databases for flexibility and scalability.
-1. Key Functional Modules:
+3. Key Functional Modules:
 * User Management: Handles user authentication, registration, profile management, and role-based access control.
 * Analytics and Reporting: Collects, analyzes, and visualizes data on user engagement, performance metrics, and platform usage.
 * Security Measures: Implements encryption, authentication, authorization, and monitoring mechanisms to safeguard user data and ensure compliance.
-1. External Integrations:
+4. External Integrations:
 * Payment Gateways: Integrates with payment providers for processing transactions securely.
 * Educational Resources: Integrates with third-party content providers and learning management systems to expand available resources.
 ## Components
@@ -55,6 +55,8 @@ Clients should not be forced to depend on interfaces they don't use. For example
 High-level modules should not depend on low-level modules; both should depend on abstractions. In the online tutoring platform, the payment system should rely on abstractions such as interfaces or abstract classes, allowing different payment gateways to be plugged into the system without requiring changes to the core payment logic.
 # Data Design 
 ## Database Schema
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/58204b7e-4278-49a5-83a0-2dbd150c6947)
+
 ## Data Flow Diagrams 
 ![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/a54b4e5d-629a-4b29-bf04-d4c59ad12604)
 
@@ -68,23 +70,23 @@ High-level modules should not depend on low-level modules; both should depend on
 * Django or Flask (Python): These frameworks can be used for backend development, providing features like user authentication, session management, and database interaction.
 * Ruby on Rails (Ruby): Another robust backend framework for building web applications, offering conventions over configurations and rapid development.
 * Express.js (Node.js): A lightweight and flexible Node.js framework suitable for building scalable and efficient server-side applications.
-1. Frontend Frameworks and Libraries:
+2. Frontend Frameworks and Libraries:
 * React.js: A popular JavaScript library for building dynamic user interfaces. It offers reusable components, virtual DOM for efficient rendering, and a strong ecosystem of third-party libraries.
 * Vue.js: Another JavaScript framework known for its simplicity and versatility. It allows for incremental adoption and offers reactive data binding and component-based architecture.
 * Angular: A comprehensive frontend framework developed by Google, offering features like two-way data binding, dependency injection, and modular development.
-1. Real-time Communication:
+3. Real-time Communication:
 * Socket.IO: A JavaScript library that enables real-time, bidirectional communication between clients and servers. It's useful for implementing features like live chat between students and tutors.
 * WebRTC: A collection of APIs that enable real-time communication directly between web browsers. It can be used for implementing video conferencing or virtual whiteboard features.
-1. Data Visualization:
+4. Data Visualization:
 * Chart.js: A simple yet flexible JavaScript library for creating responsive and interactive charts and graphs on the client-side.
 * D3.js (Data-Driven Documents): A powerful library for data visualization, providing capabilities for creating complex, custom visualizations using HTML, SVG, and CSS.
-1. Payment Processing:
+5. Payment Processing:
 * Stripe: A popular payment gateway API that supports online payments, subscriptions, and invoicing. It provides robust documentation, developer-friendly tools, and support for various payment methods.
 * PayPal SDK: PayPal offers a range of SDKs and APIs for processing online payments securely. It supports various currencies and payment methods, making it suitable for international transactions.
-1. Database Management:
+6. Database Management:
 * MongoDB: A NoSQL database that offers flexibility and scalability, making it suitable for storing unstructured or semi-structured data such as user profiles, session details, and chat transcripts.
 * PostgreSQL: A powerful open-source relational database management system known for its reliability, extensibility, and advanced features like JSONB data type support.
-1. Authentication and Authorization:
+7. Authentication and Authorization:
 * Firebase Authentication: A backend service provided by Google for authenticating users using email/password, social media logins, or phone numbers. It offers secure authentication, user management, and integration with other Firebase services.
 * Auth0: A flexible identity platform that provides features like single sign-on (SSO), multi-factor authentication, and user management. It supports various authentication methods and can be easily integrated into web applications.
 ## Services
