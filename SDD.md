@@ -1,13 +1,13 @@
 # Introduction
 ## Purpose
- Our purpose underlies into multiple occasions:
+ Our purpose of the design underlies into multiple occasions:
 1. Accessibility: Your platform aims to make education accessible to everyone, regardless of their location, age, or schedule constraints. This indicates a commitment to inclusivity and reaching learners who may otherwise face barriers to traditional education.
 1. Flexibility and Convenience: By offering flexible scheduling options, such as early morning or late-night sessions, your platform caters to the diverse schedules and preferences of students. This flexibility is essential for accommodating busy lifestyles and maximizing learning opportunities.
 1. Personalized Instruction: Prioritizing personalized instruction reflects an understanding that each student has unique learning preferences and needs. By tailoring tutoring sessions to individual students, your platform aims to optimize learning outcomes and support student success.
 1. Goal Orientation: By emphasizing the goal of helping students reach their academic goals, pursue their passions, and prepare for future success, your platform motivates learners and underscores the importance of education as a tool for personal growth and achievement.
 
 ## Scope
- The scope underlies into multiple considerations:
+ The scope of our design underlies into multiple considerations:
 1. Platform Functionality: The design scope includes developing the technical infrastructure and functionality required for the online tutoring platform to operate smoothly. This encompasses features such as user registration, session scheduling, real-time communication tools (e.g., chat, video conferencing), content sharing capabilities, and secure payment processing.
 1. User Experience (UX) Design: UX design is crucial for ensuring that the platform is intuitive, easy to navigate, and visually appealing for users. The scope involves creating user-friendly interfaces for students, tutors, and administrators, as well as optimizing the platform for various devices (e.g., desktops, tablets, smartphones) to accommodate different learning environments and preferences.
 1. Quality Assurance and Support: Ensuring the quality of tutoring services and providing ongoing support to users are essential components of the design scope. This includes implementing mechanisms for tutor vetting and training, monitoring session quality, collecting user feedback, and offering technical assistance to resolve issues promptly.
