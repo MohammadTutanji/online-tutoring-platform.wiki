@@ -52,8 +52,6 @@ Clients should not be forced to depend on interfaces they don't use. For example
 1. Dependency Inversion Principle (DIP):
 High-level modules should not depend on low-level modules; both should depend on abstractions. In the online tutoring platform, the payment system should rely on abstractions such as interfaces or abstract classes, allowing different payment gateways to be plugged into the system without requiring changes to the core payment logic.
 # Data Design 
-## Database Schema
-![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/58204b7e-4278-49a5-83a0-2dbd150c6947)
 
 
 ## Entity Relationship Diagram (ERD) 
