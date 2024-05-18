@@ -1,4 +1,17 @@
+Table of Content
+1. [Introduction](#Introduction)
+
+1.  [System Architecture ](#System-Architecture )
+
+1. [Design patterns and Principles](#Design-patterns-and-Principles)
+
+1. [Data Design](#Data-Design)
+
+1. [User Interface Design](#User-Interface-Design)
+
+1. [Dependencies](#Dependencies)
 # Introduction
+
 ## Purpose
  Our purpose of the design underlies into multiple occasions:
 1. Accessibility: Your platform aims to make education accessible to everyone, regardless of their location, age, or schedule constraints. This indicates a commitment to inclusivity and reaching learners who may otherwise face barriers to traditional education.
