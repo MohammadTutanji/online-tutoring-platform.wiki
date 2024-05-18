@@ -18,6 +18,8 @@
 ![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/90befb5f-5cc1-43fd-9a8c-f63e04794875)
 
 ## Components
+<img width="799" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/1a395bdc-bdbc-44c6-b057-01d7856bbc7f">
+
 ## Interactions 
 # Design patterns and Principles
 ## Design Patterns
