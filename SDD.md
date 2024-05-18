@@ -103,6 +103,8 @@ Clients
 <img width="799" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/1a395bdc-bdbc-44c6-b057-01d7856bbc7f">
 
 ## Interactions 
+<img width="609" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/12c8ea73-c56f-4e80-8def-aad04844f758">
+
 # Design patterns and Principles
 ## Design Patterns
 1. Decorator Pattern:
