@@ -15,20 +15,8 @@
 
 # System Architecture 
 ## Overview 
-1. Client Interface:
-* Web Application: Responsive web application accessible from desktop and mobile browsers.
-* Mobile Application: Cross-platform mobile app for iOS and Android devices, offering on-the-go access.
-2. Server-Side Components:
-* Web Server: Hosts the web application, serving static and dynamic content to clients.
-* Application Server: Implements business logic, manages user sessions, and orchestrates interactions between clients and other services.
-* Database Server: Stores user data, session information, content, and analytics data. Utilizes relational and non-relational databases for flexibility and scalability.
-3. Key Functional Modules:
-* User Management: Handles user authentication, registration, profile management, and role-based access control.
-* Analytics and Reporting: Collects, analyzes, and visualizes data on user engagement, performance metrics, and platform usage.
-* Security Measures: Implements encryption, authentication, authorization, and monitoring mechanisms to safeguard user data and ensure compliance.
-4. External Integrations:
-* Payment Gateways: Integrates with payment providers for processing transactions securely.
-* Educational Resources: Integrates with third-party content providers and learning management systems to expand available resources.
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/90befb5f-5cc1-43fd-9a8c-f63e04794875)
+
 ## Components
 ## Interactions 
 # Design patterns and Principles
