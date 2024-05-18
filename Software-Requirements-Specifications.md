@@ -34,7 +34,7 @@ Welcome to our online tutoring platform. Whether you're striving for better grad
 1. Scalability - The platform can scale up in users and usage without performance loss.
 1. Feedback and Improvement - Users will provide feedback to iteratively improve their platform experience.
 # Context Diagram
-![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/0269a640-c308-4ff7-b2fa-c6f1a4a2b517)
+<img width="629" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/3b0b5ee6-ad8c-405d-825d-76fdfd23b0c1">
 
 # Use case
 
