@@ -29,89 +29,41 @@
 # System Architecture 
 ## Overview 
 The platform is designed to support multiple clients and various services necessary for a comprehensive online tutoring experience. Let's break down each component:
-Clients
+1. Clients: The clients represent different users interacting with the platform. These clients could be using a web browsers, mobile applications, or other ways that users use to access the tutoring platform.
+1. Internet: The Internet represents the network over which all communication between clients and services occurs. It is crucial for connecting users with the backend services hosted on remote servers.
+1. Backend Services: The Backend Services is divided into multiple components:-
 
-- *Client 1 to Client 5*: These represent different users interacting with the platform. These clients could be web browsers, mobile applications, or other interfaces that users use to access the tutoring platform.
-
-#### *Internet*
-
-- This represents the network over which all communication between clients and services occurs. It is crucial for connecting users with the backend services hosted on remote servers.
-
-#### *Backend Services*
-
-1. *User Service*
-   - *Components:*
-     - *Dashboard:* Provides a personalized interface for users, showing their schedules, notifications, and other relevant information.
-   - *Functions:*
-     - Manages user profiles and their interactions with the platform.
-     - Stores and retrieves user-specific data such as profiles, learning progress, and session history.
-
-2. *Authentication Service*
-   - *Components:*
-     - *Authentication:* Handles user login, registration, and session management.
-   - *Functions:*
-     - Provides secure access control mechanisms.
-     - Verifies user credentials and issues authentication tokens for secure communication.
-
-3. *Session Service*
-   - *Components:*
-     - *Booking:* Manages the scheduling and booking of tutoring sessions.
-   - *Functions:*
-     - Allows users to book, modify, and cancel tutoring sessions.
-     - Manages the calendar and availability of tutors.
-
-4. *WebSocket Service*
-   - *Components:*
-     - *Real-time Communication:* Supports live video, audio, and chat functionalities.
-   - *Functions:*
-     - Facilitates real-time interaction between tutors and students.
-     - Ensures low-latency communication for an effective tutoring experience.
-
-5. *Payment Service*
-   - *Components:*
-     - *Payments:* Handles all financial transactions on the platform.
-   - *Functions:*
-     - Manages payment processing for session bookings and subscriptions.
-     - Integrates with external payment gateways like Stripe or PayPal for secure transactions.
-
-### *How It Works*
-
-1. *User Interaction:*
-   - Users (students, tutors) interact with the platform through various clients (web or mobile apps).
-   - They perform actions such as logging in, viewing the dashboard, booking sessions, attending live sessions, and making payments.
-
-2. *Authentication:*
-   - Users authenticate themselves using the Authentication Service.
-   - Once authenticated, users receive tokens that allow secure interaction with other services.
-
-3. *Session Management:*
-   - Users book tutoring sessions through the Session Service.
-   - The service checks the availability of tutors and schedules sessions accordingly.
-
-4. *Real-time Communication:*
-   - During a tutoring session, the WebSocket Service handles real-time video, audio, and chat between the student and tutor.
-   - This service ensures that the communication is smooth and low-latency.
-
-5. *Payments:*
-   - Users can make payments for individual sessions or subscribe to plans using the Payment Service.
-   - This service securely processes transactions and updates the user's subscription status.
-
-### *Benefits of This Architecture*
-
-1. *Scalability:*
-   - Each service can be scaled independently based on the load, ensuring the platform can handle a growing number of users.
-
-2. *Maintainability:*
-   - The separation of concerns (each service handling a specific aspect of the platform) makes it easier to maintain and update the system.
-
-3. *Flexibility:*
-   - New features or services can be added without disrupting the existing system, allowing the platform to evolve over time.
-
-4. *Security:*
-   - Secure authentication and payment processing ensure that user data and financial transactions are protected.
-
+1.1. User Service
+   1. 1. 1. Components:
+     *  Dashboard: Provides a personalized interface for users, showing their schedules, notifications, and other relevant information.
+   1. 1. 1. Functions:
+     *  Manages user profiles and their interactions with the platform.
+     *  Stores and retrieves user-specific data such as profiles, learning progress, and session history.
+1. 1.  Authentication Service
+   1. 1. 1. Components:
+     * Authentication: Handles user login, registration, and session management.
+   1. 1. 1. Functions:
+     * Provides secure access control mechanisms.
+     * Verifies user credentials and issues authentication tokens for secure communication.
+1. 1. Session Service
+   1. 1. 1. Components:
+     * Booking Manages the scheduling and booking of tutoring sessions.
+   1. 1. 1. Functions:
+     *  Allows users to book, modify, and cancel tutoring sessions.
+     *  Manages the calendar and availability of tutors.
+1. 1.  WebSocket Service
+   1. 1. 1. Components:
+     * Real-time Communication: Supports live video, audio, and chat functionalities.
+   1. 1. 1. Functions:
+     *  Facilitates real-time interaction between tutors and students.
+      * Ensures low-latency communication for an effective tutoring experience.
+1. 1. Payment Service
+   1. 1. 1. Components:
+     * Payments: Handles all financial transactions on the platform.
+   1. 1. 1. Functions:
+     * Manages payment processing for session bookings and subscriptions.
+     *  Integrates with external payment gateways like Stripe or PayPal for secure transactions.
 ![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/90befb5f-5cc1-43fd-9a8c-f63e04794875)
-
 ## Components
 <img width="799" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/1a395bdc-bdbc-44c6-b057-01d7856bbc7f">
 
