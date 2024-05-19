@@ -63,20 +63,154 @@ Welcome to our online tutoring platform. Whether you're striving for better grad
 | Use case name | Online tutor platform |
 ---|---
 |Primary Actors| Student|
-|Secondary Actors| Tutor, payment Gateway|
-|Precondition| Student must be registered and logged into the online tutoring platform.
-|            |Tutor availability must be known.|
-|Postcondition| Tutoring session is scheduled and confirmed.|
-|             | Payment for the session is processed successfully|
-|Normal Flow  | Student logs into the online tutoring platform.|
-|              | Student navigates to the scheduling interface.|
-|              | Student selects desired date and time for the tutoring session.|
-|              | Student chooses preferred tutor|
-|              | Platform checks tutor availability for the selected date and time.|
-|              | If tutor is available, session is reserved and confirmed.|
-|              | Student proceeds to payment step.|
-|              | Student provides payment details.|
-|              | Payment Gateway processes the payment transaction.|
-|              | Payment confirmation is received|
-|              | Student receives confirmation of scheduled tutoring session.|
+|use case name | Study course|
+|Precondition| 1. The student has access to the internet and a device capable of accessing the study course platform.|
+|            | 2. The student is not yet enrolled in the desired study course.|
+|            | 3. The study course platform is operational and accessible.|
+|Postcondition|1. The student is successfully enrolled in the chosen study course and gains access to course materials, resources, and learning modules.
+|             |2. The student can begin studying and participating in the course according to the schedule and guidelines provided by the platform and instructor. |
+|Normal Flow  | 1.The student navigates to the study course platform's website or application.
+|              |2. The platform prompts the student to log in or create an account if they are not already logged in.|
+|               |3. The student enters their login credentials (username/email and password) and clicks the "Login" button.|
+|               |4. The platform verifies the student's credentials and grants access to their account.|
+|               |5. Once logged in, the platform presents the student with options to explore available study courses.|
+|                |6. The student browses through the list of study courses or uses search filters to find a specific course.|
+|                 |7. The platform displays detailed information about each course, including the course title, description, instructor, duration, syllabus, and enrollment options.|
+|                  |8. The student selects the desired study course by clicking on its title or "Enroll" button.|
+|                  |9. The platform prompts the student to confirm their enrollment in the selected course.|
+|                   |10. The student confirms their enrollment by clicking on the "Enroll" or "Confirm" button.|
+|                  |11. The platform processes the enrollment request and updates the student's account to reflect their enrollment in the chosen course.|
+|                  |12. The student receives a confirmation message or email containing details about the enrolled course, such as the start date, duration, and any additional instructions.|
+
+
+| Use case name | Online tutor platform |
+---|---
+|Primary Actors| Student|
+|use case name | Schedule course|
+|Precondition| 1. The student has successfully logged into their account on the study course platform..|
+|            | 2.The student has selected a course they wish to enroll in..|
+|Postcondition|1. The student is successfully scheduled for the chosen course with the selected time slot.|
+|             |2. The student can access course materials, resources, and participate in the course according to the scheduled time and guidelines provided by the platform and instructor.|
+|Normal Flow  | 1.The student navigates to the course details page of the desired course.|
+|              |2. The platform displays information about the course, including the course title, description, instructor, duration, schedule, and available time slots.|
+|               |3. The student reviews the course details and available time slots to find a suitable schedule.|
+|               |4. The platform presents the student with options to view available time slots for the course.|
+|               |5. The student selects a specific time slot from the available options by clicking on it.|
+|                |6. The platform prompts the student to confirm their selection.|
+|                 |7. The student confirms their chosen time slot by clicking on the "Confirm" or "Schedule" button.|
+|                  |8. The platform processes the scheduling request and updates the student's account to reflect their enrollment in the chosen course with the selected schedule.|
+|                  |9. The student receives a confirmation message or email containing details about the scheduled course, including the start date, time, duration, and any additional instructions.|
+
+
+
+| Use case name | Online tutor platform |
+---|---
+|Primary Actors| Student|
+|use case name | give feedback|
+|Precondition| 1. The student has successfully completed a course on the platform.|
+|            | 2.The student is logged into their account on the study course platform..|
+|Postcondition|1. The student's feedback is successfully submitted and recorded in the platform's database.|
+|             |2. The platform may use the feedback to improve the course content, instructor performance, and overall student experience for future iterations of the course.|
+|Normal Flow  | 1.The student navigates to the completed course within their account dashboard or course history.|
+|              |2.The platform displays options for providing feedback on the course.|
+|               |3. The student selects the option to provide feedback, typically labeled as "Give Feedback" or "Rate Course".|
+|               |4.The platform presents the student with a feedback form or survey, including fields for rating different aspects of the course and providing comments.|
+|               |5. The student fills out the feedback form by rating various aspects of the course, such as content quality, instructor effectiveness, course materials, and overall satisfaction.|
+|                |6.The student provides additional comments or suggestions in the designated text field, expressing their thoughts and opinions on the course.|
+|                 |7. After completing the feedback form, the student submits their feedback by clicking on the "Submit" or "Send" button.|
+|                  |8. The platform acknowledges the submission of feedback and records it in the system.|
+
+
+
+| Use case name | Online tutor platform |
+---|---
+|Primary Actors| Student|
+|use case name | Enhance Learning experience|
+|Precondition| 1. The student is logged into their account on the study course platform.|
+|            | 2. The student has access to the course(s) they are enrolled in.|
+|Postcondition|1. The student's learning experience is enriched through active engagement with platform features and resources.|
+|             |2. The student gains a deeper understanding of course materials and concepts, develops critical thinking and problem-solving skills, and achieves their learning objectives.|
+|Normal Flow  | 1. The student navigates to the course dashboard or homepage of the platform.|
+|              |2. The platform presents the student with various features and resources to enhance their learning experience.|
+|               |3. The student explores the available features and resources, selecting those that align with their learning goals and preferences.|
+|               |4.The student engages with the selected features and resources to deepen their understanding of course materials and concepts.|
+|               |5. Throughout their learning journey, the student actively engages with course materials, interacts with peers and instructors, and seeks assistance or clarification as needed.|
+|                |6.The student takes advantage of additional support services offered by the platform, such as tutoring sessions, study groups, or academic advising, to further enhance their learning experience.|
+|                 |7. As the student progresses through the course, they reflect on their learning experience, adapt their study strategies as necessary, and continue to utilize platform features and resources effectively.|
+
+
+
+| Use case name | Online tutor platform |
+---|---
+|Primary Actors| Student|
+|use case name | prioritize personalized Instructions |
+|Precondition| 1. The student is logged into their account on the study course platform.|
+|            | 2. The student has access to courses and learning materials on the platform.|
+|Postcondition|1. The student's learning experience is enhanced through personalized instruction tailored to their individual needs, preferences, and goals.|
+|             |2. The student achieves their learning objectives, gains valuable knowledge and skills, and experiences academic success and personal growth.|
+|Normal Flow  | 1. The student navigates to their account dashboard or course homepage on the platform.|
+|              |2. The platform presents the student with options to personalize their learning experience|
+|               |3. The student reviews and adjusts their profile settings and learning preferences to reflect their unique learning style, preferences, and objectives.|
+|               |4. Based on their preferences and goals, the student selects courses and learning materials that align with their interests and desired outcomes.|
+|               |5. The platform utilizes the student's profile and preferences to deliver personalized instruction and recommendations.|
+|                |6.The student engages with personalized instruction and resources provided by the platform, actively participating in course activities, seeking assistance when needed, and monitoring their progress.|
+|                 |7. Throughout their learning journey, the student reflects on their experiences, adjusts their learning strategies as necessary, and communicates feedback to instructors and platform administrators to further optimize personalized instruction.|
+
+
+
+| Use case name | Online tutor platform |
+---|---
+|Primary Actors| Student|
+|use case name | pay course |
+|Secondary Actors| payment gateway|
+|use case name | confirm payment |
+|Precondition| 1. The student is logged into their account on the study course platform.|
+|            | 2. The student has selected a course they wish to enroll in.|
+|            | 3. The student has selected the payment option for the chosen course.|
+|Postcondition|1. The student's payment for the course is successfully processed and authorized.|
+|             |2. The student is enrolled in the course, gaining access to course materials, resources, and learning modules according to the platform's policies.|
+|Normal Flow  | 1. The student initiates the payment process by selecting the payment option for the chosen course.|
+|              |2. The platform presents the student with payment options, such as credit/debit card, PayPal, or other available payment methods.|
+|               |3. The student selects their preferred payment method from the available options.|
+|               |4. The platform securely transmits the payment transaction request to the payment gateway, including the payment details provided by the student.|
+|               |5. The payment gateway receives the payment transaction request from the platform.|
+|                |6.The payment gateway verifies the authenticity and security of the payment transaction request.|
+|                 |7. The payment gateway validates the payment details provided by the student, such as card information or PayPal account details.|
+|                 | 8. The payment gateway communicates with the financial institution associated with the student's selected payment method to authorize the transaction.|
+|                |9. The financial institution verifies the payment details, checks for available funds, and processes the payment authorization request.|
+|               | 10. Upon successful authorization, the financial institution sends a confirmation response to the payment gateway.|
+|                |11. The payment gateway receives the confirmation response from the financial institution and updates the status of the payment transaction as "authorized."|
+|          | 12. The payment gateway sends a confirmation message or response to the study course platform indicating that the payment transaction has been successfully authorized.|
+|           | 13. The platform confirms the payment and updates the student's account to reflect their enrollment in the course.|
+|            | 14. The student receives a confirmation message or email containing details about the enrolled course, such as the start date, duration, and any additional instructions.|
+
+
+
+
+| Use case name | Online tutor platform |
+---|---
+|Primary Actors| Student|
+|use case name | choose tutor |
+|Secondary Actors| tutor|
+|use case name | teach course |
+|Precondition| 1. The student is logged into their account on the study course platform.|
+|            | 2. The student has initiated the process of teaching a course on the platform.|
+|            | 3. The tutor is logged into their account on the study course platform.|
+|            | 4. The tutor has expertise in the subject area of the course they are teaching.|
+|Postcondition|1.The student successfully selects a tutor to teach the course, and the platform notifies the tutor about the student's choice.|
+|             |2. The tutor confirms their availability and acceptance of the teaching request, and the course is scheduled for teaching. The platform notifies the student about the tutor's acceptance.|
+|Normal Flow  | 1. The student navigates to the "Teach Course" section of the platform.|
+|              |2. The platform presents the student with options to select a tutor for teaching the course.|
+|               |3. The student browses through the list of available tutors who specialize in the subject area of the course|
+|               |4. The student reviews the profiles and qualifications of the available tutors, including their experience, expertise, teaching style, and availability.|
+|               |5. Based on their preferences and requirements, the student selects a tutor from the list.|
+|                |6.The platform notifies the selected tutor about the student's choice and requests their confirmation to teach the course.|
+|                 |7. The tutor receives a notification from the platform regarding a student's request to teach a course.|
+|                 | 8. The tutor reviews the course details, including the subject area, course objectives, and student's selection.|
+|                | 9. If the tutor agrees to teach the course, they confirm their availability and acceptance of the teaching request.|
+|                | 10. The platform updates the course details to reflect the tutor's acceptance, and the course is scheduled for teaching.|
+|                | 11. The platform notifies the student that their chosen tutor has accepted the teaching request.|
+
+
+
 
