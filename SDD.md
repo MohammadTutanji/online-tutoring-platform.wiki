@@ -72,12 +72,8 @@ The platform is designed to support multiple clients and various services necess
 
 # Design patterns and Principles
 ## Design Patterns
-1. Decorator Pattern:
-The decorator pattern could be used to enhance sessions with additional features or resources. For example, a premium session decorator could add access to advanced tools or specialized resources for an additional fee.
 1. Observer Pattern:
 The observer pattern could be applied to notify students and tutors about changes in session status. For example, when a session is booked, canceled, or rescheduled, registered students and tutors could be notified automatically.
-1. Singleton Pattern:
-The singleton pattern could be used to ensure that only one instance of important classes, such as the payment gateway interface, exists throughout the application. This ensures centralized control and management of payment transactions.
 
 ## Principles
 1. Single Responsibility Principle (SRP):
@@ -86,19 +82,15 @@ Each class or module within the system should have only one responsibility. For 
 Software entities (classes, modules, functions) should be open for extension but closed for modification. For instance, the platform's session booking system should be designed in a way that allows for the addition of new session types or features (such as one-on-one tutoring, group sessions) without modifying existing code.
 1. Liskov Substitution Principle (LSP):
 Subtypes should be substitutable for their base types without altering the correctness of the program. In the context of the online tutoring platform, different types of sessions (e.g., individual sessions, group sessions) should be interchangeable without affecting the overall behavior expected by students or tutors.
-1. Interface Segregation Principle (ISP):
-Clients should not be forced to depend on interfaces they don't use. For example, the Session interface should provide only the methods necessary for managing sessions, without including unrelated methods that would be used by other parts of the system. This prevents unnecessary coupling and simplifies interface design.
 1. Dependency Inversion Principle (DIP):
 High-level modules should not depend on low-level modules; both should depend on abstractions. In the online tutoring platform, the payment system should rely on abstractions such as interfaces or abstract classes, allowing different payment gateways to be plugged into the system without requiring changes to the core payment logic.
 # Data Design 
-
 
 ## Entity Relationship Diagram (ERD) 
 ![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/a54b4e5d-629a-4b29-bf04-d4c59ad12604)
 
 ## Database Schema
 ![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/58204b7e-4278-49a5-83a0-2dbd150c6947)
-
 
 
 # User Interface Design
