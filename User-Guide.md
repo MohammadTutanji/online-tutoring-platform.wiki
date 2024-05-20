@@ -1,7 +1,7 @@
 # Table of Content
 1. [Introduction](#Introduction)
 
-1. [#User Interface Overview](#User-Interface-Overview)
+1. [User Interface Overview](#User-Interface-Overview)
 
 1. [How to login?](#How-to-login)
 
