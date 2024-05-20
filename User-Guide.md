@@ -13,6 +13,28 @@
 
 1. [How to view Free Live Courses?](How-to-view-Free-Live-Courses)
 
+# Introduction
+## Overview of the Software
+Welcome to Maestro Tutoring, an online platform designed to connect students with experienced tutors for a wide range of subjects and skills. This guide will help you navigate the platform, from signing up and booking sessions to making the most of your learning experience!
+
+## Purpose of the User Guide
+The purpose of the user guide for Maestro Tutoring is to provide users with a comprehensive, step-by-step resource that helps them effectively utilize the platform. It aims to ensure a smooth and efficient experience for both new and returning users.
+
+## Target audience and prerequisites
+* Target Audience:
+1. Students: From elementary to college levels, seeking help in various subjects.
+1. Parents: Looking for reliable tutoring services for their children.
+1. Professionals: Seeking to acquire new skills or improve existing ones.
+1. Tutors: Qualified individuals looking to offer their tutoring services.
+* Prerequisites:
+1. Internet Access: Stable internet connection for smooth online sessions.
+1. Device: Computer, tablet, or smartphone with a microphone and camera.
+1. Basic Tech Skills: Ability to navigate websites and use online communication tools.
+1. Email Address: For account creation and communication.
+
+# User Interface Overview
+
+
 # How to login?
 ![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/e02202dd-58b6-4282-8706-15453cff2409)
 
