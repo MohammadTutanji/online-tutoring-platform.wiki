@@ -1,4 +1,8 @@
 # Table of Content
+1. [Introduction](#Introduction)
+
+1. [#User Interface Overview](#User-Interface-Overview)
+
 1. [How to login?](#How-to-login)
 
 1. [How to sign up?](#How-to-sign-up)
@@ -11,7 +15,22 @@
 
 1. [How to view Prices?](#How-to-view-Prices)
 
-1. [How to view Free Live Courses?](How-to-view-Free-Live-Courses)
+1. [How to view Free Live Courses?](#How-to-view-Free-Live-Courses)
+
+1. [Data Input And Output](#Data-Input-And-Output)
+
+
+1. [Troubleshooting and FAQs:](#Troubleshooting-and-FAQs)
+
+1. [Tips and Best Practices](#Tips-and-Best-Practices)
+
+1. [User Permission and Security](#User-Permission-and-Security)
+
+1. [Support and contact Information](#Support-and-contact-Information)
+
+1. [Glossary](#Glossary)
+
+
 
 # Introduction
 ## Overview of the Software
