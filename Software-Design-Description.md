@@ -126,11 +126,8 @@ High-level modules should not depend on low-level modules; both should depend on
 # Dependencies
 
 ## Services
-1. Communication APIs:
-Twilio: Twilio provides APIs for integrating voice, video, and messaging capabilities into web and mobile applications. It could be used for implementing features like SMS notifications, voice calls, or video conferencing between students and tutors.
-1. Email Services:
-SendGrid, Amazon SES, Mailgun: These email delivery services offer APIs for sending transactional emails, such as account verification emails, password reset notifications, and session reminders. They provide features like email tracking, template management, and deliverability monitoring.
-1. Payment Gateway Services:
-Stripe, PayPal, Braintree: These payment gateway services facilitate secure online payments, allowing students to pay for tutoring sessions using credit/debit cards, digital wallets, or alternative payment methods. They handle payment processing, fraud detection, and PCI compliance.
-1. Customer Support and Helpdesk Services:
-Zendesk, Freshdesk, Intercom: These customer support platforms provide features like ticket management, live chat support, and knowledge base integration. They help streamline communication between students, tutors, and platform administrators, resolving issues and providing assistance in real-time.
+1. User Service: This service is the front-facing part of the application that interacts with the user. It’s responsible for presenting the ‘Dashboard’, which is the main interface where users can view and manage their personal information, settings, and interact with various features of the application. It’s likely to handle requests related to account creation, profile updates, and data retrieval.
+1. Authentication Service: This service is crucial for security. It verifies the identity of users by checking credentials like usernames and passwords against a database. Once a user is authenticated, they are granted access to the application. This service may also handle password resets, two-factor authentication, and maintain security logs.
+1. Session Service: After authentication, this service maintains a session for the user. It tracks the user’s interactions with the application during their visit. The ‘Booking’ function suggests it could be specifically managing reservations or appointments. It ensures that the user doesn’t have to re-authenticate every time they make a new request within the application.
+1. WebSocket Service: This service enables real-time communication (‘Real-time Communication’) across the web. It’s used in scenarios where information needs to be pushed to clients instantly, such as chat applications, live notifications, or real-time data feeds. Unlike traditional HTTP requests, WebSockets allow for a two-way interactive communication session between the user’s browser and the server.
+1. Payment Service: This service handles all aspects of payments within the application. It processes transactions, manages payment methods, and secures sensitive financial data. The service might also be integrated with external payment gateways and ensure compliance with financial regulations. It’s a critical component for e-commerce platforms, subscription services, and any other application that involves monetary transactions.
