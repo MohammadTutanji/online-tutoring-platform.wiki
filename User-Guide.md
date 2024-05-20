@@ -1,5 +1,5 @@
 # How to login?
-![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/c74c8919-1558-4a20-97c3-e25f494d1cf2)
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/e02202dd-58b6-4282-8706-15453cff2409)
 
 1. Click on login button.
 
@@ -17,21 +17,21 @@
 
 # How to sign up?
 
-![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/04fbe7e7-aa28-4527-a625-60d63229c5f9)
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/9582bf72-6b3d-4901-a06c-1294387c8d3f)
 
 1. Click on sign in button.
 
-![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/ea0f1e1b-b070-4378-bab6-81346cc071b9)
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/e7712f31-92c4-475b-ba27-a4ab818864c7)
 
 2. Fill up the required personal information, then click on "confirm" button.
 
-![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/20b19663-9688-4c46-af28-895a5ae5dfa7)
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/81ab962e-59a0-4142-a512-a7ef13caca5d)
 
 3. When you click on "confirm" button, it will take you to Home page.
 
 # How to view Courses?
 
-![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/e9c70d84-ece4-48cc-8767-943bce789d73)
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/cc379119-5095-41e4-a501-c32a102197e9)
 
 1. From the top left of the Home page,  click on " MyCourses" button.
 
@@ -41,7 +41,7 @@
 
 # How to view Major?
 
-![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/e9c70d84-ece4-48cc-8767-943bce789d73)
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/147fd070-25f2-4b40-94df-f51d6fa18765)
 
 1. From the bar at the top of the Home Page click on "Major" button.
 
@@ -51,7 +51,7 @@
 
 # How to view Suggestions
 
-![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/e9c70d84-ece4-48cc-8767-943bce789d73)
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/0041af09-d0b8-464e-b5d7-2b8b5f02f1ec)
 
 1. From the bar at the top of the Home Page click on "Suggestions" button.
 
@@ -61,7 +61,7 @@
 
 # How to view Prices?
 
-![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/e9c70d84-ece4-48cc-8767-943bce789d73)
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/61aa6eb6-75ee-4a29-acd9-68598e039877)
 
 1. From the bar at the top of the Home Page click on "Prices" button.
 
@@ -69,9 +69,14 @@
 
 2. The "Prices" page will appear, which includes prices per month, 6 months and year, if you want to go back to the homepage click on "back" button.
 
-# How to view Ratings?
+# How to view Free Live Courses?
 
-![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/e9c70d84-ece4-48cc-8767-943bce789d73)
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/22d584c8-6def-4ac9-863d-0e278f7b42ac)
 
-1. 
+1. From the bar at the top of the Home Page click on "Free Live Courses" button.
+
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/fa975bd1-a25e-45fe-b4e4-9d08aa5b2e48)
+
+2. The "Free Live Courses" page will appear, which includes free live courses you may like, if you want to go back to the homepage click on "back" button.
+
 
