@@ -120,7 +120,7 @@ High-level modules should not depend on low-level modules; both should depend on
 
 <img width="314" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/74e0194e-6f19-44fd-a243-eabb3d769aa7">
 
-
+https://www.figma.com/design/OPaG6amii503e8GYoIjEyX/Untitled?node-id=0-1&t=vXIdEXfdvhZHYQzK-0
 ## Navigation
 ## UI Components 
 # Dependencies
