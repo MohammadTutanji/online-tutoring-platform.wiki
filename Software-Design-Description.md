@@ -69,6 +69,13 @@ The platform is designed to support multiple clients and various services necess
 <img width="799" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/1a395bdc-bdbc-44c6-b057-01d7856bbc7f">
 
 ## Interactions (sequence Diagram)
+
+1. System Initiates: The process begins with the system sending a scheduleSession() message to the student, likely to initiate the scheduling of a session.
+1. Student Checks Availability: The student then sends a checkAvailability() message to the tutor, inquiring about their availability for the session.
+1. Tutor Responds: The tutor responds with an availabilityStatus() message, indicating whether they are available for the requested session.
+1. Session Creation: Upon receiving the tutor’s availability status, the system proceeds with createSession() and confirmSession() messages, which likely involve setting up the actual session details and confirming them with both the student and the tutor.
+1. Payment Process: The student is then prompted by the system to makePayment(), followed by an updatePaymentStatus() message, which suggests that the payment for the session is being processed and its status updated accordingly.
+
 <img width="609" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/12c8ea73-c56f-4e80-8def-aad04844f758">
 
 # Design patterns and Principles
