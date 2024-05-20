@@ -37,7 +37,7 @@
 
 ![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/906da241-480d-4d39-a4cf-bacb1d0f715b)
 
-2. The "My Courses" page will appear which includes Course name, Rate, Tutor, certificate, Continue courses and how much left, if you want to go back to the homepage click on "back" button.
+2. The "My Courses" page will appear, which includes Course name, Rate, Tutor, certificate, Continue courses and how much left, if you want to go back to the homepage click on "back" button.
 
 # How to view Major?
 
@@ -46,4 +46,8 @@
 1. From the bar at the top of the Home Page click on "Major" button.
 
 ![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/ddb8f169-8ef5-44e2-9e27-3cabe6b0b476)
+
+2. The "Major" page will appear, which includes Major and Ratings, if you want to go back to the homepage click on "back" button.
+
+# How to view 
 
