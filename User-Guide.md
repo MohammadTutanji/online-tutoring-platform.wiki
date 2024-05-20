@@ -1,3 +1,17 @@
+# Table of Content
+1. [How to login?](#How-to-login)
+
+1. [How to sign up?](#How-to-sign-up)
+
+1. [How to view Courses?](#How-to-view-Courses)
+
+1. [How to view Major?](#How-to-view-Major)
+
+1. [How to view Suggestions?](#How-to-view-Suggestions)
+
+1. [How to view Prices?](#How-to-view-Prices)
+
+1. [How to view Free Live Courses?](How-to-view-Free-Live-Courses)
 # How to login?
 ![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/e02202dd-58b6-4282-8706-15453cff2409)
 
@@ -49,7 +63,7 @@
 
 2. The "Major" page will appear, which includes Major and Ratings, if you want to go back to the homepage click on "back" button.
 
-# How to view Suggestions
+# How to view Suggestions?
 
 ![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/0041af09-d0b8-464e-b5d7-2b8b5f02f1ec)
 
