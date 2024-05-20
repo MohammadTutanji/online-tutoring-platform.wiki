@@ -49,5 +49,12 @@
 
 2. The "Major" page will appear, which includes Major and Ratings, if you want to go back to the homepage click on "back" button.
 
-# How to view 
+# How to view Suggestions
 
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/e9c70d84-ece4-48cc-8767-943bce789d73)
+
+1. From the bar at the top of the Home Page click on "Suggestions" button.
+
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/b8481b6b-18b9-4912-bb14-c899858eedb8)
+
+2. The "Suggestions" page will appear, which includes Major and Ratings, if you want to go back to the homepage click on "back" button.
