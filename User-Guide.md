@@ -12,6 +12,7 @@
 1. [How to view Prices?](#How-to-view-Prices)
 
 1. [How to view Free Live Courses?](How-to-view-Free-Live-Courses)
+
 # How to login?
 ![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/e02202dd-58b6-4282-8706-15453cff2409)
 
