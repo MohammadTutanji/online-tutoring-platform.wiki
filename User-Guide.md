@@ -58,3 +58,12 @@
 ![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/a0152612-011b-41db-9eb4-6ec0ed1dfd7d)
 
 2. The "Suggestions" page will appear, which includes Major and Ratings, if you want to go back to the homepage click on "back" button.
+
+# How to view Prices?
+
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/e9c70d84-ece4-48cc-8767-943bce789d73)
+
+1. From the bar at the top of the Home Page click on "Prices" button.
+
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/859f5428-0537-4ae3-9b3b-0dfe3279e3ee)
+
