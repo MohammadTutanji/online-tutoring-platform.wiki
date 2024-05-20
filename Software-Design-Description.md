@@ -64,10 +64,11 @@ The platform is designed to support multiple clients and various services necess
      * Manages payment processing for session bookings and subscriptions.
      *  Integrates with external payment gateways like Stripe or PayPal for secure transactions.
 ![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/90befb5f-5cc1-43fd-9a8c-f63e04794875)
-## Components
+## Components (Class Diagram)
+
 <img width="799" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/1a395bdc-bdbc-44c6-b057-01d7856bbc7f">
 
-## Interactions 
+## Interactions (sequence Diagram)
 <img width="609" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/12c8ea73-c56f-4e80-8def-aad04844f758">
 
 # Design patterns and Principles
@@ -95,51 +96,41 @@ High-level modules should not depend on low-level modules; both should depend on
 
 # User Interface Design
 ## Wireframes
+<img width="332" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/1053c762-bde3-460c-80eb-96653b885b63">
+
+<img width="361" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/d69fd0b8-d966-46a4-acb1-1f74688c560c">
+
+<img width="341" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/0a0d43b2-e27c-49b3-92b7-450b8cf4b1cf">
+
+<img width="349" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/6a02570d-dd2e-4c07-80b9-e94cf911d736">
+
+<img width="328" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/c8c0af37-fcf8-476a-b44a-eeea75a837bc">
+
+<img width="317" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/be491749-80b3-40ee-8829-01fcd2378cfc">
+
+<img width="293" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/fdfec9b1-5407-4817-aed3-27ad63d10965">
+
+<img width="352" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/33cabe99-51ac-4376-927b-c01387c85d2f">
+
+<img width="325" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/24d85586-4c18-4987-890a-ec8638e31487">
+
+<img width="338" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/952bff6e-7aad-4187-980c-9381245fc1dc">
+
+<img width="403" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/10ee295c-71f0-46db-93bc-9a7127cb4a05">
+
+<img width="314" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/74e0194e-6f19-44fd-a243-eabb3d769aa7">
+
+
 ## Navigation
 ## UI Components 
 # Dependencies
-## External Libraries
-1. Web Development Frameworks:
-* Django or Flask (Python): These frameworks can be used for backend development, providing features like user authentication, session management, and database interaction.
-* Ruby on Rails (Ruby): Another robust backend framework for building web applications, offering conventions over configurations and rapid development.
-* Express.js (Node.js): A lightweight and flexible Node.js framework suitable for building scalable and efficient server-side applications.
-2. Frontend Frameworks and Libraries:
-* React.js: A popular JavaScript library for building dynamic user interfaces. It offers reusable components, virtual DOM for efficient rendering, and a strong ecosystem of third-party libraries.
-* Vue.js: Another JavaScript framework known for its simplicity and versatility. It allows for incremental adoption and offers reactive data binding and component-based architecture.
-* Angular: A comprehensive frontend framework developed by Google, offering features like two-way data binding, dependency injection, and modular development.
-3. Real-time Communication:
-* Socket.IO: A JavaScript library that enables real-time, bidirectional communication between clients and servers. It's useful for implementing features like live chat between students and tutors.
-* WebRTC: A collection of APIs that enable real-time communication directly between web browsers. It can be used for implementing video conferencing or virtual whiteboard features.
-4. Data Visualization:
-* Chart.js: A simple yet flexible JavaScript library for creating responsive and interactive charts and graphs on the client-side.
-* D3.js (Data-Driven Documents): A powerful library for data visualization, providing capabilities for creating complex, custom visualizations using HTML, SVG, and CSS.
-5. Payment Processing:
-* Stripe: A popular payment gateway API that supports online payments, subscriptions, and invoicing. It provides robust documentation, developer-friendly tools, and support for various payment methods.
-* PayPal SDK: PayPal offers a range of SDKs and APIs for processing online payments securely. It supports various currencies and payment methods, making it suitable for international transactions.
-6. Database Management:
-* MongoDB: A NoSQL database that offers flexibility and scalability, making it suitable for storing unstructured or semi-structured data such as user profiles, session details, and chat transcripts.
-* PostgreSQL: A powerful open-source relational database management system known for its reliability, extensibility, and advanced features like JSONB data type support.
-7. Authentication and Authorization:
-* Firebase Authentication: A backend service provided by Google for authenticating users using email/password, social media logins, or phone numbers. It offers secure authentication, user management, and integration with other Firebase services.
-* Auth0: A flexible identity platform that provides features like single sign-on (SSO), multi-factor authentication, and user management. It supports various authentication methods and can be easily integrated into web applications.
+
 ## Services
-1. Cloud Hosting Services:
-Amazon Web Services (AWS), Google Cloud Platform (GCP), Microsoft Azure: These cloud platforms offer scalable hosting solutions for web applications, providing services like virtual servers (EC2, Compute Engine), managed databases (RDS, Cloud SQL), and content delivery networks (CloudFront, CDN).
-1. Content Delivery Networks (CDNs):
-Cloudflare, Akamai, Fastly: CDNs help accelerate content delivery by caching static assets (such as images, scripts, and stylesheets) on edge servers located closer to users. This improves website performance and reduces latency for users accessing the online tutoring platform from different geographical locations.
 1. Communication APIs:
 Twilio: Twilio provides APIs for integrating voice, video, and messaging capabilities into web and mobile applications. It could be used for implementing features like SMS notifications, voice calls, or video conferencing between students and tutors.
 1. Email Services:
 SendGrid, Amazon SES, Mailgun: These email delivery services offer APIs for sending transactional emails, such as account verification emails, password reset notifications, and session reminders. They provide features like email tracking, template management, and deliverability monitoring.
-1. Analytics and Monitoring Services:
-Google Analytics, Mixpanel, Segment: These services provide insights into user behavior, traffic sources, and conversion rates, helping optimize the online tutoring platform's performance and user experience. They offer features like event tracking, A/B testing, and cohort analysis.
 1. Payment Gateway Services:
 Stripe, PayPal, Braintree: These payment gateway services facilitate secure online payments, allowing students to pay for tutoring sessions using credit/debit cards, digital wallets, or alternative payment methods. They handle payment processing, fraud detection, and PCI compliance.
-1. Geolocation Services:
-Google Maps Platform, Mapbox: These services offer APIs for geocoding, reverse geocoding, and mapping functionalities. They could be used for displaying tutors' locations on a map, calculating distances for scheduling sessions, or providing directions to tutoring centers.
-Collaboration and Productivity Tools:
-Google Workspace (formerly G Suite), Microsoft 365: These productivity suites offer email hosting, document collaboration, calendar scheduling, and video conferencing tools. They can be used for managing internal communication, scheduling meetings, and sharing educational materials with tutors and students.
 1. Customer Support and Helpdesk Services:
 Zendesk, Freshdesk, Intercom: These customer support platforms provide features like ticket management, live chat support, and knowledge base integration. They help streamline communication between students, tutors, and platform administrators, resolving issues and providing assistance in real-time.
-1. Social Media Integration:
-Facebook Login, Twitter API: Integrating social media authentication allows users to sign in to the tutoring platform using their existing social media accounts. It simplifies the registration process and encourages user engagement by leveraging social network connections.
