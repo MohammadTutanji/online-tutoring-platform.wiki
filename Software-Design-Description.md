@@ -129,7 +129,36 @@ High-level modules should not depend on low-level modules; both should depend on
 
 https://www.figma.com/design/OPaG6amii503e8GYoIjEyX/Untitled?node-id=0-1&t=vXIdEXfdvhZHYQzK-0
 ## Navigation
+1. Dashboard
+* Upon logging in, users are directed to their dashboard, which serves as a centralized hub for accessing key features and information.
+* The dashboard typically includes options to view upcoming sessions, access learning materials, manage account settings, and more.
+2. Session Booking
+* Users can navigate to the session booking section to search for tutors, view tutor profiles, and schedule tutoring sessions.
+* Filters may be provided to refine search results based on subject, availability, price, and other criteria.
+3. Session Management
+* Once sessions are booked, users can manage their scheduled sessions through a dedicated section.
+* This section allows users to view session details, reschedule sessions if necessary, and access session history.
+4. Account Settings
+* Users can access their account settings to manage profile information, update contact details, and adjust notification preferences.
+* This section may also include options to change passwords, update payment information, and review session history.
+5. Logout
+* At any time, users can log out of their accounts by selecting the logout option, typically located in the user profile menu or navigation bar.
+
 ## UI Components 
+1. Navigation Bar
+* The navigation bar typically appears at the top of the interface and contains links to different sections of the platform, such as dashboard, session booking, tutor profiles, learning resources, account settings, and help/support.
+2. Dashboard
+* The dashboard serves as the central hub where users can access an overview of their account activity, including upcoming sessions, recent notifications, and quick links to essential features.
+3. Search Bar
+* The search bar allows users to search for tutors, subjects, or learning resources by entering keywords or using filters to refine search results.
+4. Session Booking Form
+* The session booking form enables users to schedule tutoring sessions by selecting dates, times, subjects, and tutors. It may also include options for specifying session duration, adding notes, or selecting payment methods.
+5. Session Management
+* The session management section allows users to view and manage their scheduled tutoring sessions, including session details, dates, times, tutor information, and options for rescheduling or canceling sessions.
+6. Feedback and Ratings
+* Users can provide feedback and ratings for tutors based on their tutoring experiences, helping to maintain quality and accountability within the platform.
+
+
 # Dependencies
 
 ## Services
