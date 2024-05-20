@@ -67,3 +67,11 @@
 
 ![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/859f5428-0537-4ae3-9b3b-0dfe3279e3ee)
 
+2. The "Prices" page will appear, which includes prices per month, 6 months and year, if you want to go back to the homepage click on "back" button.
+
+# How to view Ratings?
+
+![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/e9c70d84-ece4-48cc-8767-943bce789d73)
+
+1. 
+
