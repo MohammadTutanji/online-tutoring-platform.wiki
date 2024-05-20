@@ -33,8 +33,43 @@ The purpose of the user guide for Maestro Tutoring is to provide users with a co
 1. Email Address: For account creation and communication.
 
 # User Interface Overview
+## Description of the main interface elements
 
+<img width="361" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/b803ab49-d4c0-45ca-a6ba-0a304e9e26a9">
 
+This is the Home Page that consists of MyCourse, Major, Suggestions, Prices, and  Free Live Courses.
+
+## Explanation of menus, buttons, icons, and other interactive components
+By pressing MyCourse you will get this page
+
+<img width="315" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/327d8d97-9291-4c2b-a329-b6a2361e92e5">
+
+In this page, you can see what courses the user registered in with the name of the course, name of the tutors, and the ratings for both course and the tutors themselves. As well as, how much left of the course and also certificate for each courses that is taken after finishing the course.
+
+By pressing Major button, you will get this page.
+ 
+<img width="262" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/c916cf21-cfc7-47fb-b688-b14a15d83ff6">
+
+In this page, the user can choose his or her preferable course depending on the major that they are preferring. There you will find the name of the major and the ratings of it out of 5.
+
+By pressing suggestions button, you will get this page.
+
+<img width="292" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/7ead7507-bb0f-4353-9f75-beeb416bb873">
+
+In this page, the user will find a suggested courses depending on the previous choices the user made. there will be just like the major page.
+
+By pressing Prices button, you will get this page.
+
+<img width="287" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/7a2a2736-7d5d-4b27-a5f3-25c3270f57f7">
+
+In this page, the user will find the prices of the preferable plan month with each having a different prices depending on what plan he or she wants.
+
+By pressing Free Live Course, you will get this page.
+
+<img width="287" alt="image" src="https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130753/3eb0a699-73ff-4afb-a4b8-f33d9a7c6e0c">
+
+In this page, there will be a free live course that is randomly given. The user can watch it freely with no concerns on payments. 
+# Features and Functionality
 # How to login?
 ![image](https://github.com/MohammadTutanji/online-tutoring-platform/assets/163130846/e02202dd-58b6-4282-8706-15453cff2409)
 
@@ -116,4 +151,5 @@ The purpose of the user guide for Maestro Tutoring is to provide users with a co
 
 2. The "Free Live Courses" page will appear, which includes free live courses you may like, if you want to go back to the homepage click on "back" button.
 
-
+# Data Input And Output
+## Explanation Of data input methods
